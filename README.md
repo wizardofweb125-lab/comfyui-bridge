@@ -1,6 +1,15 @@
-# ComfyUI Bridge
+<p align="center">
+  <img src="docs/banner.svg" alt="ComfyUI Bridge" width="700"/>
+</p>
 
-Script Python pour piloter ComfyUI via son API. Permet aux agents et utilisateurs de générer des images, musique, effets sonores, vidéo, etc. en une seule commande.
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT License"/></a>
+  <img src="https://img.shields.io/badge/python-3.10+-blue?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+"/>
+  <img src="https://img.shields.io/badge/ComfyUI-API_bridge-purple?style=flat-square" alt="ComfyUI"/>
+  <img src="https://img.shields.io/badge/deps-zero-brightgreen?style=flat-square" alt="Zero dependencies"/>
+</p>
+
+CLI bridge to control ComfyUI via its API. Generate images, video, music, and sound effects from the command line or any AI agent.
 
 ## Prérequis
 
