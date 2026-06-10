@@ -1,0 +1,12 @@
+{
+  "prompt_nodes": [
+    {"node_id": "3", "field": "prompt", "role": "positive"}
+  ],
+  "params": {
+    "negative": {"node_id": "3", "field": "negative_prompt"},
+    "duration": {"node_id": "3", "field": "duration"},
+    "seed": {"node_id": "3", "field": "seed"},
+    "steps": {"node_id": "3", "field": "steps"},
+    "cfg": {"node_id": "3", "field": "cfg"}
+  }
+}

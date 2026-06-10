@@ -1,0 +1,16 @@
+{
+  "prompt_nodes": [
+    {"node_id": "5", "field": "text", "role": "positive"}
+  ],
+  "params": {
+    "image": {"node_id": "7", "field": "image"},
+    "seed": [
+      {"node_id": "11", "field": "noise_seed"},
+      {"node_id": "12", "field": "noise_seed"}
+    ],
+    "width": {"node_id": "10", "field": "width"},
+    "height": {"node_id": "10", "field": "height"},
+    "length": {"node_id": "10", "field": "length"},
+    "fps": {"node_id": "14", "field": "frame_rate"}
+  }
+}

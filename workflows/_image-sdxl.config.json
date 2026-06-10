@@ -1,0 +1,13 @@
+{
+  "prompt_nodes": [
+    {"node_id": "6", "field": "text", "role": "positive"},
+    {"node_id": "7", "field": "text", "role": "negative"}
+  ],
+  "params": {
+    "seed": {"node_id": "3", "field": "seed"},
+    "steps": {"node_id": "3", "field": "steps"},
+    "cfg": {"node_id": "3", "field": "cfg"},
+    "width": {"node_id": "5", "field": "width"},
+    "height": {"node_id": "5", "field": "height"}
+  }
+}

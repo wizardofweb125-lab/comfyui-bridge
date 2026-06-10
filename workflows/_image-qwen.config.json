@@ -1,0 +1,12 @@
+{
+  "prompt_nodes": [
+    {"node_id": "249", "field": "text", "role": "positive"}
+  ],
+  "params": {
+    "seed": {"node_id": "253", "field": "seed"},
+    "width": {"node_id": "252", "field": "width"},
+    "height": {"node_id": "252", "field": "height"},
+    "turbo": {"node_id": "256", "field": "value"},
+    "negative": {"node_id": "250", "field": "text"}
+  }
+}

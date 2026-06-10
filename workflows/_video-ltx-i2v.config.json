@@ -1,0 +1,18 @@
+{
+  "prompt_nodes": [
+    {"node_id": "320", "field": "value", "role": "positive"}
+  ],
+  "params": {
+    "image": {"node_id": "325", "field": "image"},
+    "seed": [
+      {"node_id": "279", "field": "noise_seed"},
+      {"node_id": "278", "field": "noise_seed"}
+    ],
+    "width": {"node_id": "314", "field": "value"},
+    "height": {"node_id": "301", "field": "value"},
+    "duration": {"node_id": "303", "field": "value"},
+    "fps": {"node_id": "302", "field": "value"},
+    "negative": {"node_id": "315", "field": "text"},
+    "filename_prefix": {"node_id": "324", "field": "filename_prefix"}
+  }
+}

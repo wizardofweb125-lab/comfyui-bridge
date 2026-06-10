@@ -1,0 +1,20 @@
+{
+  "prompt_nodes": [
+    {"node_id": "4", "field": "tags", "role": "positive"}
+  ],
+  "params": {
+    "lyrics": {"node_id": "4", "field": "lyrics"},
+    "seed": [
+      {"node_id": "4", "field": "seed"},
+      {"node_id": "8", "field": "seed"}
+    ],
+    "duration": [
+      {"node_id": "4", "field": "duration"},
+      {"node_id": "5", "field": "seconds"}
+    ],
+    "bpm": {"node_id": "4", "field": "bpm"},
+    "language": {"node_id": "4", "field": "language"},
+    "keyscale": {"node_id": "4", "field": "keyscale"},
+    "filename_prefix": {"node_id": "10", "field": "filename_prefix"}
+  }
+}

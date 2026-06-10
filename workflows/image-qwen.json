@@ -1,0 +1,143 @@
+{
+  "245": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+      "type": "qwen_image",
+      "device": "default"
+    }
+  },
+  "246": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "qwen_image_vae.safetensors"
+    }
+  },
+  "248": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "qwen_image_2512_fp8_e4m3fn.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "259": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": ["248", 0],
+      "lora_name": "Qwen-Image-2512-Lightning-4steps-V1.0-fp32.safetensors",
+      "strength_model": 1
+    }
+  },
+  "256": {
+    "class_type": "PrimitiveBoolean",
+    "inputs": {
+      "value": false
+    }
+  },
+  "254": {
+    "class_type": "PrimitiveInt",
+    "inputs": {
+      "value": 50
+    }
+  },
+  "257": {
+    "class_type": "PrimitiveInt",
+    "inputs": {
+      "value": 4
+    }
+  },
+  "255": {
+    "class_type": "PrimitiveFloat",
+    "inputs": {
+      "value": 4
+    }
+  },
+  "258": {
+    "class_type": "PrimitiveFloat",
+    "inputs": {
+      "value": 1
+    }
+  },
+  "260": {
+    "class_type": "ComfySwitchNode",
+    "inputs": {
+      "on_false": ["248", 0],
+      "on_true": ["259", 0],
+      "switch": ["256", 0]
+    }
+  },
+  "261": {
+    "class_type": "ComfySwitchNode",
+    "inputs": {
+      "on_false": ["254", 0],
+      "on_true": ["257", 0],
+      "switch": ["256", 0]
+    }
+  },
+  "262": {
+    "class_type": "ComfySwitchNode",
+    "inputs": {
+      "on_false": ["255", 0],
+      "on_true": ["258", 0],
+      "switch": ["256", 0]
+    }
+  },
+  "247": {
+    "class_type": "ModelSamplingAuraFlow",
+    "inputs": {
+      "model": ["260", 0],
+      "shift": 3.1
+    }
+  },
+  "249": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": ["245", 0],
+      "text": ""
+    }
+  },
+  "250": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": ["245", 0],
+      "text": "低分辨率，低画质，肢体畸形，手指畸形，画面过饱和，蜡像感，人脸无细节，过度光滑，画面具有AI感。构图混乱。文字模糊，扭曲"
+    }
+  },
+  "252": {
+    "class_type": "EmptySD3LatentImage",
+    "inputs": {
+      "width": 1328,
+      "height": 1328,
+      "batch_size": 1
+    }
+  },
+  "253": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": ["247", 0],
+      "positive": ["249", 0],
+      "negative": ["250", 0],
+      "latent_image": ["252", 0],
+      "seed": 464857551335368,
+      "steps": ["261", 0],
+      "cfg": ["262", 0],
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1
+    }
+  },
+  "251": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": ["253", 0],
+      "vae": ["246", 0]
+    }
+  },
+  "263": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": ["251", 0],
+      "filename_prefix": "bridge/QwenImg"
+    }
+  }
+}
